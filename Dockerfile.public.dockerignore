@@ -1,0 +1,16 @@
+**
+!app.py
+!README.md
+!DATA_LICENSE.md
+!source/
+!source/**
+!digital_twin/
+!digital_twin/**
+!reports/
+!reports/ENGINEERING_EDITION_GUIDE.md
+!reports/audit_protocol.md
+!reports/implementation_status.md
+!deploy/
+!deploy/serving-lock.txt
+**/__pycache__/
+**/*.pyc

@@ -1,0 +1,13 @@
+ARG PYTHON_VERSION=3.12
+FROM python:${PYTHON_VERSION}-slim
+WORKDIR /app
+RUN useradd -m -u 1000 appuser
+COPY deploy/serving-lock.txt /tmp/serving-lock.txt
+RUN pip install --no-cache-dir -r /tmp/serving-lock.txt
+COPY --chown=appuser:appuser app.py README.md DATA_LICENSE.md ./
+COPY --chown=appuser:appuser source ./source
+COPY --chown=appuser:appuser digital_twin ./digital_twin
+COPY --chown=appuser:appuser reports ./reports
+USER appuser
+EXPOSE 7860
+CMD ["python","-m","uvicorn","app:app","--host","0.0.0.0","--port","7860","--limit-concurrency","48"]

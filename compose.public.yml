@@ -1,0 +1,57 @@
+services:
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.public
+      args:
+        PYTHON_VERSION: ${PYTHON_VERSION:-3.12}
+    environment:
+      KELMARSH_OLLAMA_BASE: http://ollama:11434
+      KELMARSH_LLAMA_MODEL: llama3.2:3b
+      KELMARSH_OLLAMA_TIMEOUT: "300"
+      KELMARSH_EVIDENCE_CHARS: "8000"
+      KELMARSH_LLAMA_CONTEXT: "4096"
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    volumes:
+      - ./public/release:/app/public/release:ro
+    depends_on:
+      - ollama
+    restart: unless-stopped
+  ollama:
+    image: ${OLLAMA_IMAGE:-ollama/ollama:latest}
+    environment:
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      OLLAMA_MAX_QUEUE: "2"
+    volumes:
+      - ollama_models:/root/.ollama
+    restart: unless-stopped
+  gateway:
+    image: nginx:stable-alpine
+    volumes:
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "127.0.0.1:7860:8080"
+    depends_on:
+      - dashboard
+    restart: unless-stopped
+  https:
+    image: caddy:2-alpine
+    profiles: ["public"]
+    environment:
+      KELMARSH_DOMAIN: ${KELMARSH_DOMAIN:-localhost}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - gateway
+    restart: unless-stopped
+volumes:
+  ollama_models:
+  caddy_data:
+  caddy_config:

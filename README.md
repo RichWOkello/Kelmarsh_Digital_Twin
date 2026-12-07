@@ -8,6 +8,12 @@ The idea is straightforward: learn how a turbine normally behaves under differen
 
 ## Explore the project
 
+- [Interactive 3D Digital Twin](https://richwokello.github.io/Kelmarsh_Digital_Twin/)
+- [Streamlit Dashboard](https://kelmarshdigitaltwin-richardwanjalaokello.streamlit.app/)
+
+Both editions are publicly accessible without
+requiring a local installation.
+
 | Edition | What it offers |
 | --- | --- |
 | [GitHub Pages](https://richwokello.github.io/Kelmarsh_Digital_Twin/) | The original Engineering Edition interface adapted for static hosting, with seven days of historical measurements, animated 3D, fleet controls, a map fallback and an evidence-based browser assistant. Link becomes available once Pages is deployed. |
@@ -102,3 +108,4 @@ See [DATA_LICENSE.md](DATA_LICENSE.md) for original data attribution. The datase
 I'm Richard Wanjala Okello, with a background in control engineering and an interest in data science, machine learning and industrial systems. Kelmarsh brings those interests together: the engineering behaviour of a real machine, the measurements that describe it, and the challenge of turning those measurements into something useful.
 
 [GitHub profile](https://github.com/RichWOkello) · [Project repository](https://github.com/RichWOkello/Kelmarsh_Digital_Twin)
+

@@ -1,0 +1,10 @@
+.....................................................................    [100%]
+69 passed in 8.56s
+1536 × 960: both actual Plotly graphs contained; status cleared; no-data and upload/replay transitions passed; event card clear
+1536 × 960: glass inspector, map and scene controls contained; section navigation accessible
+1280 × 720: both actual Plotly graphs contained; status cleared; no-data and upload/replay transitions passed; event card clear
+1280 × 720: glass inspector, map and scene controls contained; section navigation accessible
+390 × 844: both actual Plotly graphs contained; status cleared; no-data and upload/replay transitions passed; event card clear
+390 × 844: glass inspector, map and scene controls contained; section navigation accessible
+
+JavaScript module syntax checks: scene.js and main.js passed using Node.js.

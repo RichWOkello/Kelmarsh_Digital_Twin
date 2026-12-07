@@ -1,0 +1,10 @@
+................................................................         [100%]
+64 passed in 5.58s
+
+Both JavaScript modules: syntax checks passed.
+Actual uploaded geometry and evaluation endpoints: six positions; 64 candidate events; 25 detected.
+Longest matched warning in the uploaded results: 29.26155093 days.
+Terrain bounds printed from actual geometry; no raster installed.
+Chromium browser navigation attempt: net::ERR_BLOCKED_BY_ADMINISTRATOR.
+External Three.js retrieval: could not resolve host.
+Actual revised rendering, interaction and recording: not executed.

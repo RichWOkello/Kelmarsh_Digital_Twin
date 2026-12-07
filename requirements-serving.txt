@@ -1,0 +1,7 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.6,<1.9
+joblib>=1.4,<2
+scipy>=1.12,<2
+fastapi>=0.115,<1
+uvicorn>=0.32,<1

@@ -1,0 +1,33 @@
+{
+  "approved": false,
+  "reviewer": "",
+  "notes": "Review the original signal mapping, quality flags, timestamp and angular conventions, and event codes before changing approved to true.",
+  "wind_speed_definition": "Use a stable individual anemometer across all years, not the changing primary channel",
+  "signal_sources": {},
+  "event_schema": {
+    "member_pattern": "",
+    "header_row": 0,
+    "start": "",
+    "end": "",
+    "code": "",
+    "description": "",
+    "code_categories": {},
+    "point_events": false
+  },
+  "event_coverage_confirmed": false,
+  "unlogged_generating_is_normal": false,
+  "static_schema": {
+    "header_row": 0,
+    "id": "",
+    "latitude": "",
+    "longitude": "",
+    "elevation": "",
+    "hub_height": "",
+    "elevation_datum": ""
+  },
+  "reference_reconstruction_reviewed": false,
+  "directions_are_true_north_clockwise_from": false,
+  "pitch_convention_reviewed": false,
+  "reference_reports_directory": "reports/reference_checks",
+  "timestamp_convention": ""
+}

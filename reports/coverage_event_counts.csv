@@ -1,0 +1,68 @@
+turbine,category,endpoint_basis,count
+1,curtailment,recorded,8
+1,fault,recorded,149
+1,forced_stop,recorded,136
+1,maintenance,recorded,168
+1,normal,recorded,385
+1,notice,point notice; duration unknown,33517
+1,notice,recorded,1405
+1,standby,point notice; duration unknown,14549
+1,standby,recorded,7659
+1,unknown,conservative exclusion; actual end unknown,2
+1,unknown,recorded,123
+2,curtailment,recorded,11
+2,fault,recorded,84
+2,forced_stop,recorded,171
+2,maintenance,recorded,122
+2,normal,recorded,222
+2,notice,point notice; duration unknown,29957
+2,notice,recorded,980
+2,standby,point notice; duration unknown,12964
+2,standby,recorded,6804
+2,unknown,conservative exclusion; actual end unknown,4
+2,unknown,recorded,116
+2,unknown,reviewed reversed maintenance timestamps; exclusion bounds only; recorded duration unknown; source data row 1623,1
+3,curtailment,recorded,8
+3,fault,recorded,58
+3,forced_stop,recorded,113
+3,maintenance,recorded,144
+3,normal,recorded,384
+3,notice,point notice; duration unknown,43021
+3,notice,recorded,779
+3,standby,point notice; duration unknown,19068
+3,standby,recorded,10427
+3,unknown,conservative exclusion; actual end unknown,3
+3,unknown,recorded,125
+4,curtailment,recorded,7
+4,fault,recorded,50
+4,forced_stop,recorded,124
+4,maintenance,recorded,128
+4,normal,recorded,352
+4,notice,point notice; duration unknown,32480
+4,notice,recorded,763
+4,standby,point notice; duration unknown,13974
+4,standby,recorded,7629
+4,unknown,conservative exclusion; actual end unknown,2
+4,unknown,recorded,136
+5,curtailment,recorded,6
+5,fault,recorded,72
+5,forced_stop,recorded,146
+5,maintenance,recorded,131
+5,normal,recorded,332
+5,notice,point notice; duration unknown,36372
+5,notice,recorded,977
+5,standby,point notice; duration unknown,15527
+5,standby,recorded,8334
+5,unknown,conservative exclusion; actual end unknown,1
+5,unknown,recorded,128
+6,curtailment,recorded,6
+6,fault,recorded,69
+6,forced_stop,recorded,163
+6,maintenance,recorded,123
+6,normal,recorded,464
+6,notice,point notice; duration unknown,48930
+6,notice,recorded,911
+6,standby,point notice; duration unknown,21233
+6,standby,recorded,11766
+6,unknown,conservative exclusion; actual end unknown,5
+6,unknown,recorded,136

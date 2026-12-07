@@ -1,0 +1,51 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/.gitkeep
+data/audited/*
+!data/audited/.gitkeep
+data/metadata/*
+!data/metadata/.gitkeep
+*.part
+data/processed/*
+reports/source_review/
+reports/reference_checks/
+reports/screen_recording/
+*.tif
+*.tiff
+
+reports/sensitivity/
+data/terrain/
+
+reports/engineering_research/
+
+# GitHub publication exclusions
+/models/
+/public/release/
+/config/review.json
+
+# Downloaded archives
+*.zip
+*.7z
+*.tar.gz
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.pyc
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local visual verification
+/reports/reference_rendering/
+

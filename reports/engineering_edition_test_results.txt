@@ -1,0 +1,20 @@
+ENGINEERING EDITION — executed software verification
+
+Python: ........................................................................ [ 79%]
+...................                                                      [100%]
+91 passed in 19.23s
+
+
+Chromium (stubbed scene, artificial responses):
+1536 × 960: clock switch, inspector tabs, inspector collapse, assistant request and panel bounds passed
+1280 × 720: clock switch, inspector tabs, inspector collapse, assistant request and panel bounds passed
+390 × 844: clock switch, inspector tabs, inspector collapse, assistant request and panel bounds passed
+
+
+JavaScript: five changed ES modules passed node syntax checks.
+
+Solar: nine assertions passed. Wind motion: eleven assertions passed.
+
+Artificial scientific interval test: separate calibration and test partitions passed.
+
+NOT EXECUTED: real full-release research runs, full GPU rendering, remote weather response, Llama inference, actual aerial imagery, Docker, public deployment.

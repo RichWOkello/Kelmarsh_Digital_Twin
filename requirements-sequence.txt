@@ -1,0 +1,2 @@
+# Optional recurrent temperature model; install only when explicitly enabled.
+torch>=2.5,<3

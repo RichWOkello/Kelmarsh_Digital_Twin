@@ -1,0 +1,9 @@
+# Visual build 8 — moving wind and turbine wakes
+
+Stop the existing server, extract the archive into the existing project root, and replace the named files. Start `python -m uvicorn app:app --port 8008`. Open http://127.0.0.1:8008 and hard-refresh. The scene heading should show Visual build 8. The chat button should say Ask about this project. No model training, terrain installation or dataset download is required.
+
+Wind moves in elapsed display seconds even when historical replay is paused. The historical interval supplies the measured wind speed and meteorological direction. Ambient trails vary in length, height and curvature, and use a speed-weighted circular direction average. Each operating turbine has its own downstream wake parcels, with changing shape, spreading radius and fading ends. Nighttime trails are more subdued. Airflow and Wakes remain independent switches; missing or zero wind data hides affected trails. Reduced-motion settings freeze trail animation. The model does not calculate atmospheric turbulence, a measured wake deficit, or computational fluid dynamics; all curves and local parcel speed variation are illustrative. The coordinate bearing correction remains provisional.
+
+Local visual acceptance: pause replay, watch the field for 10 seconds, then turn Airflow off and on. Turn Wakes off and on independently. Select an interval with different wind direction/speed, and observe the direction change. Check ground view and night mode. Confirm the labels, assistant and inspector still work. If any shader error occurs, inspect the browser console and report it. The code has been syntax-checked and the motion mathematics tested, but full GPU rendering has not been verified in this environment.
+
+Developer test: `node --experimental-default-type=module scripts/check_wind_motion.mjs` (Node.js is optional; not required to run the dashboard).

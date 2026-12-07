@@ -1,0 +1,92 @@
+{
+  "record": 16807551,
+  "version": "4",
+  "published": "2025-08-12",
+  "licence": "Creative Commons Attribution 4.0 International",
+  "files": [
+    {
+      "name": "Kelmarsh_SCADA_2016_3082.zip",
+      "year": 2016,
+      "kind": "measurements_and_events",
+      "md5": "ca8efbb6dbcfae3516583937eb5b5402"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2017_3083.zip",
+      "year": 2017,
+      "kind": "measurements_and_events",
+      "md5": "c78263ee52ee0e48e2cb4bbaa1ba211a"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2018_3084.zip",
+      "year": 2018,
+      "kind": "measurements_and_events",
+      "md5": "972e5280172216a5fe76dcab19c741b0"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2019_3085.zip",
+      "year": 2019,
+      "kind": "measurements_and_events",
+      "md5": "14348a1572b722e1be10e53cd145c39a"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2020_3086.zip",
+      "year": 2020,
+      "kind": "measurements_and_events",
+      "md5": "e189e02da98f32e74acc72e8559ef0db"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2021_4456.zip",
+      "year": 2021,
+      "kind": "measurements_and_events",
+      "md5": "4e0ef3d65f067fd3d8f3d30e79ab01ae"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2022_4457.zip",
+      "year": 2022,
+      "kind": "measurements_and_events",
+      "md5": "b695d2b21cd5a236b2e690e0a43df5ab"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2023_5961.zip",
+      "year": 2023,
+      "kind": "measurements_and_events",
+      "md5": "685d9589347d1866f6f2cfe45b9af4f4"
+    },
+    {
+      "name": "Kelmarsh_SCADA_2024_5962.zip",
+      "year": 2024,
+      "kind": "measurements_and_events",
+      "md5": "e9e3318f5b393d8596ff1801f8da0414"
+    },
+    {
+      "name": "Kelmarsh_WT_static.csv",
+      "kind": "metadata",
+      "md5": "af3a038f0f7fddfc1608ad0bfc8cf5ba"
+    },
+    {
+      "name": "Kelmarsh_WT_dataSignalMapping.csv",
+      "kind": "metadata",
+      "md5": "ca8fe399ab15ae7111d3214c632efd36"
+    },
+    {
+      "name": "Kelmarsh_12.3MW_6xSenvion_MM92.kmz",
+      "kind": "metadata",
+      "md5": "9b40d215744e437f96786a4da2d2845d"
+    },
+    {
+      "name": "Kelmarsh_Grid_Meter_4458.zip",
+      "kind": "optional_meter",
+      "md5": "2696caad88ea08ac22e5fa00da9c3c46"
+    },
+    {
+      "name": "Kelmarsh_PMU_2023_2024_5968.zip",
+      "kind": "optional_meter",
+      "md5": "de6c2c9d66a28ec30995839ac3516097"
+    },
+    {
+      "name": "Kelmarsh_PMU_4459.zip",
+      "kind": "optional_meter",
+      "md5": "10b5caa4ac9c65de60d186efe8bdc8f7"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+1536 × 960: both actual Plotly graphs contained; status cleared; no-data and upload/replay transitions passed; event card clear
+1280 × 720: both actual Plotly graphs contained; status cleared; no-data and upload/replay transitions passed; event card clear
+390 × 844: both actual Plotly graphs contained; status cleared; no-data and upload/replay transitions passed; event card clear
+
+Both JavaScript module syntax checks passed.
+Nine artificial height interpolation assertions passed.

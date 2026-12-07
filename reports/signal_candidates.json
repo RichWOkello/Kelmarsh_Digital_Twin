@@ -1,0 +1,102 @@
+{
+  "wind_speed": [
+    {
+      "signal": "Wind speed Sensor 1 (m/s)",
+      "header_unit": "m/s",
+      "mapping_candidate_rows": "59"
+    },
+    {
+      "signal": "Wind speed Sensor 2 (m/s)",
+      "header_unit": "m/s",
+      "mapping_candidate_rows": "60"
+    }
+  ],
+  "wind_direction": [
+    {
+      "signal": "Wind direction (\u00b0)",
+      "header_unit": "\u00b0",
+      "mapping_candidate_rows": "57"
+    }
+  ],
+  "ambient_temperature": [],
+  "pitch_a": [
+    {
+      "signal": "Blade angle (pitch position) A (\u00b0)",
+      "header_unit": "\u00b0",
+      "mapping_candidate_rows": "4"
+    }
+  ],
+  "pitch_b": [
+    {
+      "signal": "Blade angle (pitch position) B (\u00b0)",
+      "header_unit": "\u00b0",
+      "mapping_candidate_rows": "5"
+    }
+  ],
+  "pitch_c": [
+    {
+      "signal": "Blade angle (pitch position) C (\u00b0)",
+      "header_unit": "\u00b0",
+      "mapping_candidate_rows": "6"
+    }
+  ],
+  "nacelle_direction": [
+    {
+      "signal": "Nacelle position (\u00b0)",
+      "header_unit": "\u00b0",
+      "mapping_candidate_rows": "33"
+    },
+    {
+      "signal": "Yaw bearing angle (\u00b0)",
+      "header_unit": "\u00b0",
+      "mapping_candidate_rows": "61"
+    }
+  ],
+  "power": [
+    {
+      "signal": "Power (kW)",
+      "header_unit": "kW",
+      "mapping_candidate_rows": "35"
+    }
+  ],
+  "rotor_speed": [
+    {
+      "signal": "Rotor speed (RPM)",
+      "header_unit": "RPM",
+      "mapping_candidate_rows": "42"
+    }
+  ],
+  "gearbox_oil_temperature": [
+    {
+      "signal": "Gear oil temperature (\u00b0C)",
+      "header_unit": "\u00b0C",
+      "mapping_candidate_rows": "19"
+    }
+  ],
+  "gearbox_bearing_temperature": [
+    {
+      "signal": "Front bearing temperature (\u00b0C)",
+      "header_unit": "\u00b0C",
+      "mapping_candidate_rows": "15"
+    }
+  ],
+  "generator_bearing_temperature": [
+    {
+      "signal": "Generator bearing rear temperature (\u00b0C)",
+      "header_unit": "\u00b0C",
+      "mapping_candidate_rows": "22"
+    },
+    {
+      "signal": "Generator bearing front temperature (\u00b0C)",
+      "header_unit": "\u00b0C",
+      "mapping_candidate_rows": "21"
+    }
+  ],
+  "generator_stator_temperature": [
+    {
+      "signal": "Stator temperature 1 (\u00b0C)",
+      "header_unit": "\u00b0C",
+      "mapping_candidate_rows": "43"
+    }
+  ]
+}

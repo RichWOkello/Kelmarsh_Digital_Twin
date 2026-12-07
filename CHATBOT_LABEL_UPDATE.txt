@@ -1,0 +1,1 @@
+Extract into the existing Kelmarsh_Digital_Twin project root and replace matching files. Requires Visual Build 7. Refresh the browser with Ctrl+Shift+R. Only the assistant label, title, accessible launcher label and guide were changed. No Python, model or scene code changed. Static text and identifier checks passed; browser rendering was not retested.

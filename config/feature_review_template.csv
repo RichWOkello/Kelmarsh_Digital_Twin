@@ -1,0 +1,17 @@
+physical_quantity,exact_source_header,mapping_row,unit,aggregation,coverage_start,coverage_end,semantics_review,approved
+wind speed,,,,,,,,false
+wind speed sensor one,,,,,,,,false
+wind speed sensor two,,,,,,,,false
+wind direction,,,,,,,,false
+ambient temperature,,,,,,,,false
+blade pitch angle A,,,,,,,,false
+blade pitch angle B,,,,,,,,false
+blade pitch angle C,,,,,,,,false
+nacelle direction,,,,,,,,false
+active electrical power,,,,,,,,false
+rotor speed,,,,,,,,false
+gearbox oil temperature,,,,,,,,false
+gearbox bearing temperature,,,,,,,,false
+generator bearing temperature,,,,,,,,false
+generator stator temperature,,,,,,,,false
+energy export,,,,,,,,false

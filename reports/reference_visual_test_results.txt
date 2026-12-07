@@ -1,0 +1,17 @@
+........................................................................ [ 91%]
+.......                                                                  [100%]
+79 passed in 19.67s
+
+Browser checks (artificial scene and assistant response; initial version guard corrected):
+1536 × 960: clock switch, inspector tabs, inspector collapse, assistant request and panel bounds passed
+1280 × 720: clock switch, inspector tabs, inspector collapse, assistant request and panel bounds passed
+390 × 844: clock switch, inspector tabs, inspector collapse, assistant request and panel bounds passed
+
+Nine solar assertions passed (season, day/night, bearing, unit vector and absolute time).
+Summer noon 61.04 177.53 Daylight
+Winter noon 14.18 179.62 Daylight
+Winter midnight -61.01 359.34 Night
+
+JavaScript syntax: three modules passed.
+Local capture utility syntax passed; real browser capture not executed.
+Full rendering not executed: no usable browser WebGL context; Three.js download failed DNS resolution. No actual aerial raster or local Llama inference tested.

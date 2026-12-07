@@ -1,0 +1,15 @@
+PASS meteorological north flows south
+PASS meteorological east flows west
+PASS meteorological south flows north
+PASS orientation correction retained
+PASS wind displacement uses elapsed seconds
+PASS zero elapsed seconds freezes motion
+PASS wrap preserves excess travel
+PASS ambient streak is curved and terrain-aware
+PASS wake evolves with elapsed time
+PASS wake extends downstream and fades
+PASS trails taper at both ends
+11 checks passed
+........................................................................ [ 88%]
+.........                                                                [100%]
+81 passed in 20.37s

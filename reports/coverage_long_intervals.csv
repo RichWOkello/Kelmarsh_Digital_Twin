@@ -1,0 +1,181 @@
+turbine,start,end,code,category,description,source,endpoint_basis,exclusion_hours
+6,2020-06-07 12:20:51+00:00,2021-01-20 12:02:20+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2020_3086.zip/Status_Kelmarsh_6_2020-01-01_-_2021-01-01_233.csv,recorded,5447.6913888888885
+6,2020-06-07 12:20:51+00:00,2021-01-20 12:02:20+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,5447.6913888888885
+2,2021-03-15 23:14:16+00:00,2021-09-08 10:38:07+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_2_2021-01-01_-_2022-01-01_229.csv,recorded,4235.3975
+3,2021-03-26 13:40:18+00:00,2021-09-09 11:47:34+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_3_2021-01-01_-_2022-01-01_230.csv,recorded,4006.121111111111
+6,2022-07-11 13:32:21+00:00,2022-09-15 10:46:38+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,1581.2380555555555
+3,2018-01-18 18:03:23+00:00,2018-03-13 14:08:31+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,1292.0855555555556
+2,2020-07-31 17:05:54+00:00,2020-09-22 14:17:26+00:00,3870,notice,Overload transformer fan outlet air,Kelmarsh_SCADA_2020_3086.zip/Status_Kelmarsh_2_2020-01-01_-_2021-01-01_229.csv,recorded,1269.1922222222222
+5,2022-07-26 11:29:12+00:00,2022-09-15 13:31:14+00:00,6350,notice,Check nacelle position!,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_5_2022-01-01_-_2023-01-01_232.csv,recorded,1226.033888888889
+1,2019-04-09 10:09:03+00:00,2019-05-21 10:06:24+00:00,1860,notice,Oil filter gear choked,Kelmarsh_SCADA_2019_3085.zip/Status_Kelmarsh_1_2019-01-01_-_2020-01-01_228.csv,recorded,1007.9558333333333
+3,2018-04-20 05:50:54+00:00,2018-05-30 08:32:23+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,962.6913888888889
+1,2019-02-24 16:46:28+00:00,2019-04-04 12:35:45+00:00,1860,notice,Oil filter gear choked,Kelmarsh_SCADA_2019_3085.zip/Status_Kelmarsh_1_2019-01-01_-_2020-01-01_228.csv,recorded,931.8213888888889
+3,2018-03-14 13:50:46+00:00,2018-04-20 05:31:31+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,879.6791666666667
+6,2022-04-13 20:48:09+00:00,2022-05-19 11:39:09+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,854.85
+2,2016-11-01 16:08:41+00:00,2016-12-03 18:41:28+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,recorded,770.5463888888889
+6,2022-07-16 02:06:06+00:00,2022-08-16 17:22:53+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,759.2797222222222
+4,2021-08-12 15:15:46+00:00,2021-09-10 10:01:28+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_4_2021-01-01_-_2022-01-01_231.csv,recorded,690.7616666666667
+4,2022-02-11 11:35:33+00:00,2022-03-11 13:06:20+00:00,20,maintenance,Manual stop - on site,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,673.5130555555555
+3,2018-07-10 21:02:22+00:00,2018-08-06 18:53:22+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,645.85
+3,2018-06-15 09:14:52+00:00,2018-07-10 20:26:04+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,611.1866666666666
+6,2021-02-08 14:08:56+00:00,2021-03-05 13:57:48+00:00,20,maintenance,Manual stop - on site,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,599.8144444444445
+5,2016-01-24 15:12:46+00:00,2016-02-17 08:10:10+00:00,3835,notice,Cable panel breaker open,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,568.9566666666667
+3,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_3_2022-01-01_-_2023-01-01_230.csv,recorded,565.3358333333333
+3,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_3_2022-01-01_-_2023-01-01_230.csv,recorded,565.3358333333333
+5,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_5_2022-01-01_-_2023-01-01_232.csv,recorded,565.3358333333333
+1,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_1_2022-01-01_-_2023-01-01_228.csv,recorded,565.3358333333333
+5,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_5_2022-01-01_-_2023-01-01_232.csv,recorded,565.3358333333333
+1,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_1_2022-01-01_-_2023-01-01_228.csv,recorded,565.3358333333333
+2,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,565.3358333333333
+2,2022-09-16 21:30:41+00:00,2022-10-10 10:50:50+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,565.3358333333333
+6,2022-09-16 21:30:42+00:00,2022-10-10 10:50:50+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,565.3355555555555
+6,2022-09-16 21:30:42+00:00,2022-10-10 10:50:50+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,565.3355555555555
+5,2016-01-25 01:34:01+00:00,2016-02-17 08:10:10+00:00,7324,unknown,Check time synchronization,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,conservative exclusion; actual end unknown,558.6025
+1,2016-12-17 16:38:07+00:00,2017-01-09 12:51:27+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,548.2222222222222
+1,2016-12-17 16:38:07+00:00,2017-01-09 12:51:27+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_1_2017-01-01_-_2018-01-01_228.csv,recorded,548.2222222222222
+4,2021-07-20 20:35:26+00:00,2021-08-12 13:28:55+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_4_2021-01-01_-_2022-01-01_231.csv,recorded,544.8913888888889
+4,2021-07-20 20:35:26+00:00,2021-08-12 13:28:55+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_4_2021-01-01_-_2022-01-01_231.csv,recorded,544.8913888888889
+2,2016-12-03 18:54:41+00:00,2016-12-25 12:06:47+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,recorded,521.2016666666667
+5,2022-12-12 00:05:26+00:00,2023-01-09 11:20:33+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_5_2023-01-01_-_2024-01-01_232.csv,recorded,479.90944444444443
+2,2022-12-12 00:05:26+00:00,2023-01-09 11:24:12+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_2_2023-01-01_-_2024-01-01_229.csv,recorded,479.90944444444443
+2,2022-12-12 00:05:26+00:00,2023-01-09 11:24:12+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,479.90944444444443
+5,2022-12-12 00:05:26+00:00,2023-01-09 11:20:33+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_5_2022-01-01_-_2023-01-01_232.csv,recorded,479.90944444444443
+5,2022-12-12 00:05:26+00:00,2023-01-09 11:20:33+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_5_2022-01-01_-_2023-01-01_232.csv,recorded,479.90944444444443
+5,2022-12-12 00:05:26+00:00,2023-01-09 11:20:33+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_5_2023-01-01_-_2024-01-01_232.csv,recorded,479.90944444444443
+3,2022-12-12 00:05:26+00:00,2023-01-09 11:22:29+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_3_2023-01-01_-_2024-01-01_230.csv,recorded,479.90944444444443
+2,2022-12-12 00:05:26+00:00,2023-01-09 11:24:12+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_2_2023-01-01_-_2024-01-01_229.csv,recorded,479.90944444444443
+2,2022-12-12 00:05:26+00:00,2023-01-09 11:24:12+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,479.90944444444443
+3,2022-12-12 00:05:26+00:00,2023-01-09 11:22:29+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_3_2023-01-01_-_2024-01-01_230.csv,recorded,479.90944444444443
+3,2022-12-12 00:05:26+00:00,2023-01-09 11:22:29+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_3_2022-01-01_-_2023-01-01_230.csv,recorded,479.90944444444443
+3,2022-12-12 00:05:26+00:00,2023-01-09 11:22:29+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_3_2022-01-01_-_2023-01-01_230.csv,recorded,479.90944444444443
+1,2016-11-22 06:58:51+00:00,2016-12-10 16:49:57+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,441.8516666666667
+6,2022-12-15 00:05:26+00:00,2023-01-09 11:18:53+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,407.90944444444443
+6,2022-12-15 00:05:26+00:00,2023-01-09 11:18:53+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,407.90944444444443
+6,2022-12-15 00:05:26+00:00,2023-01-09 11:18:53+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_6_2023-01-01_-_2024-01-01_233.csv,recorded,407.90944444444443
+6,2022-12-15 00:05:26+00:00,2023-01-09 11:18:53+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_6_2023-01-01_-_2024-01-01_233.csv,recorded,407.90944444444443
+4,2022-09-23 11:28:38+00:00,2022-10-10 10:50:50+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,407.37
+4,2022-09-23 11:28:38+00:00,2022-10-10 10:50:50+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,407.37
+1,2019-05-05 03:28:29+00:00,2019-05-21 10:13:26+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2019_3085.zip/Status_Kelmarsh_1_2019-01-01_-_2020-01-01_228.csv,recorded,390.74916666666667
+2,2016-10-10 13:43:54+00:00,2016-10-26 10:10:12+00:00,6410,notice,Manual yaw,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,recorded,380.43833333333333
+6,2021-06-16 08:30:10+00:00,2021-07-01 10:39:04+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,362.1483333333333
+1,2021-06-16 08:30:11+00:00,2021-07-01 10:39:04+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_1_2021-01-01_-_2022-01-01_228.csv,recorded,362.1480555555556
+4,2021-06-16 08:30:11+00:00,2021-07-01 10:39:04+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_4_2021-01-01_-_2022-01-01_231.csv,recorded,362.1480555555556
+5,2021-06-16 08:30:11+00:00,2021-07-01 10:39:04+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,362.1480555555556
+3,2021-06-16 08:30:11+00:00,2021-07-01 10:39:04+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_3_2021-01-01_-_2022-01-01_230.csv,recorded,362.1480555555556
+2,2021-06-16 08:30:14+00:00,2021-07-01 10:39:04+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_2_2021-01-01_-_2022-01-01_229.csv,recorded,362.14722222222224
+2,2016-01-21 14:11:59+00:00,2016-02-05 07:26:23+00:00,100,unknown,Safety chain open,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,conservative exclusion; actual end unknown,353.24
+2,2016-01-21 14:11:59+00:00,2016-02-05 07:26:23+00:00,111,unknown,Emergency stop nacelle,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,conservative exclusion; actual end unknown,353.24
+2,2016-01-21 14:11:59+00:00,2016-02-05 07:26:23+00:00,110,unknown,Emergency stop top box,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,conservative exclusion; actual end unknown,353.24
+2,2016-01-21 16:23:44+00:00,2016-02-05 07:26:23+00:00,20,unknown,Manual stop - on site,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,conservative exclusion; actual end unknown,351.0441666666667
+5,2021-11-15 09:27:54+00:00,2021-11-29 14:20:17+00:00,3400,notice,UPS warning,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,340.87305555555554
+4,2019-04-22 18:58:34+00:00,2019-05-06 18:41:17+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2019_3085.zip/Status_Kelmarsh_4_2019-01-01_-_2020-01-01_231.csv,recorded,335.71194444444444
+3,2018-08-06 19:16:32+00:00,2018-08-20 13:44:40+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,330.4688888888889
+2,2017-01-28 09:48:33+00:00,2017-02-10 13:33:15+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_2_2017-01-01_-_2018-01-01_229.csv,recorded,315.745
+4,2022-12-19 00:05:26+00:00,2023-01-09 11:21:14+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_4_2023-01-01_-_2024-01-01_231.csv,recorded,311.90944444444443
+4,2022-12-19 00:05:26+00:00,2023-01-09 11:21:14+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,311.90944444444443
+4,2022-12-19 00:05:26+00:00,2023-01-09 11:21:14+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,311.90944444444443
+4,2022-12-19 00:05:26+00:00,2023-01-09 11:21:14+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_4_2023-01-01_-_2024-01-01_231.csv,recorded,311.90944444444443
+6,2021-04-26 18:51:00+00:00,2021-05-08 17:36:01+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,286.7502777777778
+2,2018-11-02 16:23:32+00:00,2018-11-14 14:12:49+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_2_2018-01-01_-_2019-01-01_229.csv,recorded,285.82138888888886
+5,2022-04-01 14:57:22+00:00,2022-04-13 08:51:28+00:00,6350,notice,Check nacelle position!,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_5_2022-01-01_-_2023-01-01_232.csv,recorded,281.90166666666664
+3,2018-10-23 01:47:27+00:00,2018-11-03 15:52:07+00:00,3590,forced_stop,Overvoltage,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,278.0777777777778
+3,2018-10-23 01:49:50+00:00,2018-11-03 15:44:19+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,277.90805555555556
+1,2021-08-01 08:05:07+00:00,2021-08-12 11:43:48+00:00,7325,notice,Time sync. failed (SNTP error),Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_1_2021-01-01_-_2022-01-01_228.csv,recorded,267.64472222222224
+1,2016-01-23 13:09:33+00:00,2016-02-03 12:57:37+00:00,245,notice,Parameterized P red.,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,263.8011111111111
+1,2016-01-23 13:46:05+00:00,2016-02-03 12:57:37+00:00,5100,unknown,Service obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,conservative exclusion; actual end unknown,263.1922222222222
+1,2016-01-23 14:13:50+00:00,2016-02-03 12:57:37+00:00,1920,unknown,Particle sensor defect,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,conservative exclusion; actual end unknown,262.7297222222222
+5,2021-11-04 13:32:37+00:00,2021-11-15 10:14:22+00:00,20,maintenance,Manual stop - on site,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,260.6958333333333
+5,2018-10-23 01:47:27+00:00,2018-11-02 17:44:11+00:00,3590,forced_stop,Overvoltage,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_5_2018-01-01_-_2019-01-01_232.csv,recorded,255.94555555555556
+2,2018-10-23 01:47:27+00:00,2018-11-02 16:48:18+00:00,3590,forced_stop,Overvoltage,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_2_2018-01-01_-_2019-01-01_229.csv,recorded,255.01416666666665
+4,2018-10-23 01:47:27+00:00,2018-11-02 16:41:59+00:00,3590,forced_stop,Overvoltage,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_4_2018-01-01_-_2019-01-01_231.csv,recorded,254.9088888888889
+6,2018-10-23 01:47:27+00:00,2018-11-02 16:35:50+00:00,3590,forced_stop,Overvoltage,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_6_2018-01-01_-_2019-01-01_233.csv,recorded,254.80638888888888
+1,2018-10-23 01:47:27+00:00,2018-11-02 16:32:47+00:00,3590,forced_stop,Overvoltage,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_1_2018-01-01_-_2019-01-01_228.csv,recorded,254.75555555555556
+4,2018-10-23 01:49:54+00:00,2018-11-02 16:30:46+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_4_2018-01-01_-_2019-01-01_231.csv,recorded,254.6811111111111
+5,2018-10-23 01:49:55+00:00,2018-11-02 16:30:46+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_5_2018-01-01_-_2019-01-01_232.csv,recorded,254.68083333333334
+1,2018-10-23 01:49:55+00:00,2018-11-02 16:30:46+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_1_2018-01-01_-_2019-01-01_228.csv,recorded,254.68083333333334
+6,2018-10-23 01:49:49+00:00,2018-11-02 16:24:46+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_6_2018-01-01_-_2019-01-01_233.csv,recorded,254.5825
+2,2018-10-23 01:49:54+00:00,2018-11-02 16:12:45+00:00,9997,unknown,Data communication unavailable,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_2_2018-01-01_-_2019-01-01_229.csv,recorded,254.38083333333333
+5,2016-02-05 17:13:41+00:00,2016-02-15 20:19:28+00:00,3110,fault,Frequency converter error,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,243.0963888888889
+5,2016-11-01 16:18:40+00:00,2016-11-11 12:03:07+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,235.74083333333334
+2,2017-02-10 14:52:57+00:00,2017-02-20 00:41:02+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_2_2017-01-01_-_2018-01-01_229.csv,recorded,225.80138888888888
+6,2022-03-19 08:44:31+00:00,2022-03-28 13:40:42+00:00,550,fault,Pitch current asymmetry,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,220.9363888888889
+2,2016-04-23 09:56:28+00:00,2016-05-02 10:47:26+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,recorded,216.84944444444446
+1,2016-01-14 19:28:03+00:00,2016-01-23 14:36:32+00:00,111,forced_stop,Emergency stop nacelle,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,211.14138888888888
+3,2018-06-06 14:04:31+00:00,2018-06-15 08:53:27+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,210.81555555555556
+1,2016-01-14 19:28:05+00:00,2016-01-23 14:09:18+00:00,3870,notice,Overload transformer fan outlet air,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,210.68694444444444
+1,2016-01-14 19:28:15+00:00,2016-01-23 13:30:53+00:00,8402,notice,No assignment to a PMU,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,210.0438888888889
+1,2016-01-14 19:28:06+00:00,2016-01-23 13:27:50+00:00,785,notice,Error brake resistor CHP,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,209.99555555555557
+1,2016-01-14 19:28:05+00:00,2016-01-23 12:38:11+00:00,3875,notice,Overload transf. fan inlet air,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,209.16833333333332
+1,2016-01-14 19:28:05+00:00,2016-01-23 12:38:11+00:00,1825,notice,Overload gear bypass filter,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,209.16833333333332
+1,2016-01-14 19:28:05+00:00,2016-01-23 11:27:46+00:00,3830,notice,Supply circuit breaker earthed,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,207.9947222222222
+1,2016-01-14 19:28:05+00:00,2016-01-23 11:27:46+00:00,3835,notice,Cable panel breaker open,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,207.9947222222222
+1,2016-01-14 19:28:05+00:00,2016-01-23 11:27:42+00:00,2550,notice,Overload generator fan 1,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,207.9936111111111
+1,2016-01-14 19:28:05+00:00,2016-01-23 11:27:42+00:00,2655,notice,Overload generator fan 3,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,207.9936111111111
+1,2016-01-14 19:28:05+00:00,2016-01-23 11:27:42+00:00,2650,notice,Overload generator fan 2,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,207.9936111111111
+1,2016-01-24 16:51:17+00:00,2016-02-01 19:46:41+00:00,3110,fault,Frequency converter error,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,194.92333333333335
+2,2016-01-25 13:34:36+00:00,2016-02-02 16:02:02+00:00,7057,notice,Heating/fan top box faulty,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,recorded,194.4572222222222
+3,2016-01-27 15:56:48+00:00,2016-02-04 06:47:40+00:00,110,unknown,Emergency stop top box,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,conservative exclusion; actual end unknown,182.84777777777776
+3,2016-01-27 15:56:55+00:00,2016-02-04 06:47:40+00:00,6635,unknown,4-20 mA vane 2,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,conservative exclusion; actual end unknown,182.84583333333333
+3,2016-01-27 20:27:18+00:00,2016-02-04 06:47:40+00:00,1920,unknown,Particle sensor defect,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,conservative exclusion; actual end unknown,178.33944444444444
+3,2016-01-27 20:39:13+00:00,2016-02-04 06:47:40+00:00,245,notice,Parameterized P red.,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,recorded,178.14083333333335
+6,2022-05-12 02:37:43+00:00,2022-05-19 11:19:38+00:00,555,fault,Pitch angle deviation,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,176.69861111111112
+6,2022-05-12 02:47:17+00:00,2022-05-19 11:17:46+00:00,683,notice,Limit switch error 95° axis 3,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,176.50805555555556
+2,2022-11-30 16:09:31+00:00,2022-12-08 00:29:46+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,176.3375
+6,2022-05-12 03:49:53+00:00,2022-05-19 10:17:33+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,174.4611111111111
+6,2022-07-08 21:14:54+00:00,2022-07-16 01:30:09+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_6_2022-01-01_-_2023-01-01_233.csv,recorded,172.25416666666666
+3,2018-05-30 12:09:57+00:00,2018-06-06 12:01:30+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_3_2018-01-01_-_2019-01-01_230.csv,recorded,167.85916666666665
+2,2016-01-25 16:40:35+00:00,2016-02-01 15:44:32+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_2_2016-01-03_-_2017-01-01_229.csv,recorded,167.06583333333333
+2,2022-11-22 16:08:09+00:00,2022-11-29 13:30:32+00:00,20,maintenance,Manual stop - on site,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,165.37305555555557
+3,2016-01-27 20:08:10+00:00,2016-02-03 13:38:50+00:00,6410,notice,Manual yaw,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,recorded,161.51111111111112
+4,2022-09-16 21:30:42+00:00,2022-09-23 11:27:28+00:00,8400,notice,Comm. failure FPM,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,157.94611111111112
+4,2022-09-16 21:30:42+00:00,2022-09-23 11:27:28+00:00,8405,notice,Fallback setpoints active,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,157.94611111111112
+6,2021-05-11 11:41:25+00:00,2021-05-17 19:00:18+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,151.31472222222223
+4,2016-03-24 10:51:02+00:00,2016-03-30 15:52:29+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_4_2016-01-03_-_2017-01-01_231.csv,recorded,149.02416666666667
+4,2017-03-03 04:14:12+00:00,2017-03-09 07:49:08+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_4_2017-01-01_-_2018-01-01_231.csv,recorded,147.5822222222222
+5,2016-01-27 09:22:12+00:00,2016-02-02 11:41:19+00:00,245,notice,Parameterized P red.,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,146.31861111111112
+3,2020-10-29 11:22:06+00:00,2020-11-04 13:39:09+00:00,710,standby,Battery test,Kelmarsh_SCADA_2020_3086.zip/Status_Kelmarsh_3_2020-01-01_-_2021-01-01_230.csv,recorded,146.28416666666666
+6,2016-02-05 15:07:06+00:00,2016-02-11 15:36:44+00:00,714,unknown,Battery monitoring test interval,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_6_2016-01-03_-_2017-01-01_233.csv,conservative exclusion; actual end unknown,144.49388888888888
+4,2022-12-11 20:31:19+00:00,2022-12-17 19:16:25+00:00,6540,standby,Icing (anemometer),Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,142.75166666666667
+5,2021-11-05 15:32:43+00:00,2021-11-11 13:29:05+00:00,717,notice,Battery charge cycle axis 2 error,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,141.93944444444443
+5,2021-11-05 15:32:43+00:00,2021-11-11 13:29:05+00:00,718,notice,Battery charge cycle axis 3 error,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,141.93944444444443
+5,2021-11-05 15:32:43+00:00,2021-11-11 13:29:05+00:00,716,notice,Battery charge cycle axis 1 error,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,141.93944444444443
+5,2021-11-05 15:41:43+00:00,2021-11-11 13:28:46+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,141.78416666666666
+4,2022-12-12 00:05:25+00:00,2022-12-17 18:31:03+00:00,7324,notice,Check time synchronization,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,138.4272222222222
+4,2022-12-12 00:05:25+00:00,2022-12-17 18:31:03+00:00,440,notice,Repeating error BP 0,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_4_2022-01-01_-_2023-01-01_231.csv,recorded,138.4272222222222
+1,2016-02-03 12:57:37+00:00,2016-02-09 03:49:07+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,134.85833333333332
+5,2016-03-25 01:49:18+00:00,2016-03-30 15:53:05+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,134.06305555555556
+4,2018-03-06 18:44:40+00:00,2018-03-12 07:09:15+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2018_3084.zip/Status_Kelmarsh_4_2018-01-01_-_2019-01-01_231.csv,recorded,132.40972222222223
+2,2022-12-20 23:07:34+00:00,2022-12-26 11:12:29+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,132.08194444444445
+2,2022-12-26 13:24:52+00:00,2023-01-02 12:43:08+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,130.58555555555554
+2,2022-12-26 13:24:52+00:00,2023-01-02 12:43:08+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2023_5961.zip/Status_Kelmarsh_2_2023-01-01_-_2024-01-01_229.csv,recorded,130.58555555555554
+5,2021-11-21 12:02:30+00:00,2021-11-26 15:27:09+00:00,6350,notice,Check nacelle position!,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,123.41083333333333
+1,2016-03-25 12:03:30+00:00,2016-03-30 13:28:34+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_1_2016-01-03_-_2017-01-01_228.csv,recorded,121.41777777777777
+4,2017-02-24 22:56:40+00:00,2017-03-02 00:15:44+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_4_2017-01-01_-_2018-01-01_231.csv,recorded,121.31777777777778
+6,2016-03-25 14:02:20+00:00,2016-03-30 14:58:50+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_6_2016-01-03_-_2017-01-01_233.csv,recorded,120.94166666666666
+6,2021-04-19 18:44:54+00:00,2021-04-24 18:34:13+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,119.82194444444444
+3,2016-01-29 10:22:57+00:00,2016-02-03 06:59:02+00:00,6635,notice,4-20 mA vane 2,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,recorded,116.60138888888889
+2,2022-03-31 16:20:03+00:00,2022-04-05 12:48:35+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_2_2022-01-01_-_2023-01-01_229.csv,recorded,116.47555555555556
+6,2016-04-16 19:43:33+00:00,2016-04-21 14:45:15+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_6_2016-01-03_-_2017-01-01_233.csv,recorded,115.02833333333334
+5,2016-02-25 14:29:02+00:00,2016-03-01 08:42:06+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,114.21777777777778
+5,2017-01-28 09:58:11+00:00,2017-02-02 03:56:35+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_5_2017-01-01_-_2018-01-01_232.csv,recorded,113.97333333333333
+1,2021-08-15 04:05:07+00:00,2021-08-19 20:15:16+00:00,7325,notice,Time sync. failed (SNTP error),Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_1_2021-01-01_-_2022-01-01_228.csv,recorded,112.16916666666667
+6,2017-11-11 20:05:53+00:00,2017-11-16 10:31:53+00:00,3110,fault,Frequency converter error,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_6_2017-01-01_-_2018-01-01_233.csv,recorded,110.43333333333334
+4,2017-11-15 04:24:41+00:00,2017-11-19 17:03:55+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_4_2017-01-01_-_2018-01-01_231.csv,recorded,108.65388888888889
+4,2020-12-28 09:23:24+00:00,2021-01-01 19:19:37+00:00,6540,standby,Icing (anemometer),Kelmarsh_SCADA_2020_3086.zip/Status_Kelmarsh_4_2020-01-01_-_2021-01-01_231.csv,recorded,105.93694444444445
+4,2020-12-28 09:23:24+00:00,2021-01-01 19:19:37+00:00,6540,standby,Icing (anemometer),Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_4_2021-01-01_-_2022-01-01_231.csv,recorded,105.93694444444445
+4,2020-12-28 10:43:58+00:00,2021-01-01 19:19:37+00:00,6542,notice,Reset of icing st. cd. possible,Kelmarsh_SCADA_2020_3086.zip/Status_Kelmarsh_4_2020-01-01_-_2021-01-01_231.csv,recorded,104.59416666666667
+4,2020-12-28 10:43:58+00:00,2021-01-01 19:19:37+00:00,6542,notice,Reset of icing st. cd. possible,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_4_2021-01-01_-_2022-01-01_231.csv,recorded,104.59416666666667
+5,2016-03-04 21:54:47+00:00,2016-03-09 06:00:14+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,104.09083333333334
+4,2016-03-04 22:30:31+00:00,2016-03-09 06:03:14+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_4_2016-01-03_-_2017-01-01_231.csv,recorded,103.54527777777778
+5,2021-10-30 12:16:07+00:00,2021-11-03 15:42:02+00:00,3110,fault,Frequency converter error,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_5_2021-01-01_-_2022-01-01_232.csv,recorded,99.43194444444444
+5,2016-02-11 14:33:09+00:00,2016-02-15 17:14:12+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,98.68416666666667
+6,2021-03-01 10:41:39+00:00,2021-03-05 11:32:36+00:00,2125,notice,Timeout brake closed,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,96.84916666666666
+6,2021-03-01 10:56:19+00:00,2021-03-05 11:31:41+00:00,2674,notice,Overload generator heating,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,96.58944444444444
+4,2017-02-20 16:44:00+00:00,2017-02-24 16:57:40+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2017_3083.zip/Status_Kelmarsh_4_2017-01-01_-_2018-01-01_231.csv,recorded,96.22777777777777
+6,2021-04-14 18:36:45+00:00,2021-04-18 18:04:45+00:00,5000,notice,Breakdown obstacle light,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_6_2021-01-01_-_2022-01-01_233.csv,recorded,95.46666666666667
+5,2016-01-28 16:01:18+00:00,2016-02-01 15:04:42+00:00,1510,fault,Low gearbox oil pressure,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_5_2016-01-03_-_2017-01-01_232.csv,recorded,95.05666666666667
+3,2022-12-11 19:34:36+00:00,2022-12-15 14:07:31+00:00,6540,standby,Icing (anemometer),Kelmarsh_SCADA_2022_4457.zip/Status_Kelmarsh_3_2022-01-01_-_2023-01-01_230.csv,recorded,90.54861111111111
+3,2016-02-04 06:47:40+00:00,2016-02-07 22:22:56+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,recorded,87.58777777777777
+3,2016-03-05 16:30:12+00:00,2016-03-09 01:00:45+00:00,0,normal,System OK,Kelmarsh_SCADA_2016_3082.zip/Status_Kelmarsh_3_2016-01-03_-_2017-01-01_230.csv,recorded,80.50916666666667
+3,2021-08-09 07:25:06+00:00,2021-08-12 12:42:45+00:00,8000,forced_stop,Park master stop,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_3_2021-01-01_-_2022-01-01_230.csv,recorded,77.29416666666667
+3,2021-11-15 09:04:57+00:00,2021-11-18 14:08:26+00:00,25,maintenance,Manual stop without login,Kelmarsh_SCADA_2021_4456.zip/Status_Kelmarsh_3_2021-01-01_-_2022-01-01_230.csv,recorded,77.05805555555555

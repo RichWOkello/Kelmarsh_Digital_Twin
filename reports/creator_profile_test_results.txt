@@ -1,0 +1,3 @@
+Executed command: python -m pytest -q
+81 passed in 21.06s
+Actual local Llama inference: written but not executed.

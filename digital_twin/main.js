@@ -875,13 +875,17 @@ async function sendAssistantQuestion(question) {
     const requestTime = mode === 'replay' ? displayedFrameTime : null;
     const requestTurbine = selected;
     addAssistantMessage(question, 'question');
-    const waiting = addAssistantMessage('Reading local project evidence and asking Llama…', 'answer');
+    const waiting = addAssistantMessage('Checking project evidence… Complex questions may use Llama.', 'answer');
     try {
         const request={question,turbine:requestTurbine,time:requestTime,history:conversation.slice(-4)};
-        const cmd=await api('engineering/command',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(request)});
-        if(cmd.action){waiting.textContent=await engineeringUI.act(cmd.action);return;}
-        const data = await api('assistant', {method:'POST', headers:{'Content-Type':'application/json'},
-            body:JSON.stringify({question, turbine:requestTurbine, time:requestTime, history:conversation.slice(-4)})});
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 40000);
+        let data;
+        try {
+            data = await api('assistant', {method:'POST', headers:{'Content-Type':'application/json'},
+                body:JSON.stringify(request), signal:controller.signal});
+        } finally { clearTimeout(timeout); }
+        if(data.action){waiting.textContent=await engineeringUI.act(data.action);return;}
         waiting.textContent = data.answer;
         if (data.sources?.length) {
             const details = element('details');
@@ -892,7 +896,7 @@ async function sendAssistantQuestion(question) {
         conversation.push({role:'user', content:question}, {role:'assistant', content:data.answer.slice(0,3000)});
         if (conversation.length > 4) conversation.splice(0, conversation.length-4);
     } catch (error) {
-        waiting.textContent = 'Assistant unavailable: ' + error.message;
+        waiting.textContent = error.name === 'AbortError' ? 'This request exceeded the browser time limit. Try a specific project question.' : 'Assistant unavailable: ' + error.message;
     } finally {
         assistantBusy = false;
         $('assistantSend').disabled = false;

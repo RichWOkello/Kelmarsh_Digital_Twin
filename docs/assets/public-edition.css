@@ -1,0 +1,3 @@
+/* Preserve the original liquid-glass theme; only publication-specific adjustments. */
+#publicScope{font-size:.9rem;color:#516781;line-height:1.55} .public-attribution{font-size:.82rem;line-height:1.6;color:#516781;padding:20px 8px 90px} .public-attribution a{color:inherit;text-decoration:underline} .map-fallback .view-top{z-index:3} .map-fallback #blocker{pointer-events:none} button:disabled{cursor:not-allowed;opacity:.62} #sampleEnd,#sampleStart{font-size:.84rem} @media(max-width:700px){#sampleEnd,#sampleStart{font-size:.68rem}.public-attribution{padding-bottom:100px}}
+.map-fallback #blocker{z-index:2}

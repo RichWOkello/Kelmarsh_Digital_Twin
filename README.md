@@ -1,129 +1,104 @@
-# KELMARSH — Intelligent Wind Farm Digital Twin
+# Kelmarsh — Intelligent Wind Farm Digital Twin
 
-**Engineering edition — Richard Wanjala Okello.** See [the combined roadmap installation and verification guide](reports/ENGINEERING_EDITION_GUIDE.md) for the new control room, environmental weather, engineering wake estimates, copilot, and isolated scientific research. Existing reviewed releases are not overwritten.
+**An engineering and machine learning portfolio project by [Richard Wanjala Okello](https://github.com/RichWOkello).**
 
----
-title: Kelmarsh Wind Farm Digital Twin
-emoji: 🌬️
-colorFrom: green
-colorTo: blue
-sdk: docker
-app_port: 7860
-pinned: false
----
+Kelmarsh is a wind farm in Northamptonshire, England, with six Senvion MM92 turbines and a combined rated capacity of 12.3 MW. This project explores how the farm's historical operating measurements can be turned into a useful condition-monitoring system, rather than just a collection of charts.
 
-# Kelmarsh — Wind Farm Intelligence
+The idea is straightforward: learn how a turbine normally behaves under different operating conditions, compare that expectation with what was actually recorded, and investigate persistent differences. The digital twin brings those measurements and model outputs into an interactive three-dimensional scene.
 
-An explainable normal-behaviour monitoring system and interactive three-dimensional digital twin for six real Senvion MM92 wind turbines. The aim is to spot persistent deviations from normal operation and investigate the recorded event history, not to claim that every abnormality is a diagnosed mechanical failure.
+## Explore the project
 
-## Delivery status — not yet measured
+| Edition | What it offers |
+| --- | --- |
+| [GitHub Pages](https://richwokello.github.io/Kelmarsh_Digital_Twin/) | The original Engineering Edition interface adapted for static hosting, with seven days of historical measurements, animated 3D, fleet controls, a map fallback and an evidence-based browser assistant. Link becomes available once Pages is deployed. |
+| Streamlit | Embeds the same interactive 3D dashboard and browser assistant, with additional Python analytics for fleet comparisons, historical readings, charts and model evaluation. Entry point: `streamlit_app/app.py`. See the publishing guide to deploy it; the hosted URL will be added after verification. |
+| Full Engineering Edition | Local FastAPI and Three.js application with 2016–2024 replay, engineering simulations, condition reports and an optional project assistant. |
 
-All seven stages have software implementations. The original Zenodo server could not be resolved from the development environment. **No real data was downloaded, no real model was fitted, no actual failure warning lead time was measured, no terrain raster was obtained, and no public deployment or genuine screen recording exists yet.** The original static and signal mapping files must be reviewed before fitting. The application starts in an honest setup-required state. The automated tests use artificial fixtures only and are not operational results. See `reports/implementation_status.md` and `reports/test_results.txt`.
+The two hosted portfolio editions are deliberately smaller than the full local application. They use a reviewed historical export, not a live connection to the wind farm. They do not host Llama or run the full inference backend.
 
-## Project question
+## What the data says
 
-Can departures from a turbine's expected electrical, mechanical and thermal response be detected before recorded fault episodes, while keeping false alarms low? How does comparison with the other five turbines help interpret the evidence?
+The original Kelmarsh dataset covers 2016–2024 at ten-minute intervals. The project audited all 54 turbine-year files and trained normal-behaviour models on the reviewed data. The following results come from the completed original-data evaluation, not the seven-day demonstration or a new training run.
 
-## Review correction and real-data instructions
+| Metric | Held-out result (2023–2024) |
+| --- | ---: |
+| Mean power prediction R² across six turbines | 0.9893 |
+| Mean power prediction absolute error | 43.80 kW |
+| Recorded candidate fault episodes detected | 25 of 61 (40.98%) |
+| Candidate episodes not assessable | 3 |
+| Mean warning lead time among detected episodes | 13.63 days |
+| Unmatched alarm episodes | 77 |
 
-All complete replacement source files are included in this folder. Begin with [the numbered Windows run sheet](reports/REAL_DATA_RUN_SHEET.md), [terrain and browser verification](reports/TERRAIN_AND_BROWSER_CHECKLIST.md), and [the function guide](reports/FUNCTION_GUIDE.md). Run `python -m scripts.compare_evaluations` after retaining the reference files and approving the actual source review. The two complete evaluations use the same policies and independent reconstructed input files for the held-out period. No comparison values or genuine result figures exist yet.
+Power prediction worked particularly well, but predicting power accurately is not the same as reliably detecting faults. The warning evaluation missed 36 assessable candidate episodes. That is an important limitation, not a result to hide. Recorded events are candidate fault episodes rather than independently confirmed mechanical diagnoses.
 
-For a container deployment serving a selected optional recurrent model, build with `--build-arg ENABLE_SEQUENCE=1` (or configure the equivalent hosting build setting). Without that optional dependency, serving a selected recurrent model requires installing it first.
+## How it works
 
-## Quick start on Windows
+1. **Audit the data.** Check timestamps, overlapping exports, duplicate records, missing readings, signal definitions, units and event intervals. Keep original files separate from reviewed data.
+2. **Learn normal behaviour.** Compare binned reference curves, gradient boosting and fully connected neural networks. Model selection uses shared validation errors. Training precedes 2021; validation uses 2021; residual and alarm calibration use separate periods in 2022; testing uses 2023–2024.
+3. **Monitor residuals.** Compare measurements with expected values, standardise the residuals using healthy calibration statistics, and smooth the combined score causally. Persistent exceedances flag deviations for investigation.
+4. **Investigate in context.** Compare the selected turbine with the rest of the fleet, inspect historical events and replay recorded wind, rotor speed and component measurements in the digital twin.
 
-Extract the folder, open it in Visual Studio Code, and open Git Bash in the root directory. Python 3.12 is recommended. Run:
+## Inside the Engineering Edition
 
-```bash
+- A six-turbine 3D scene with measured elevation data where available, animated rotor motion, wind and illustrative wakes. Real-time and historical solar lighting can be switched independently of historical telemetry.
+- A fleet control room, component inspection schematic, model-relative energy shortfall estimates and downloadable condition investigations.
+- A separate what-if workspace for pitch, yaw and wind-speed scenarios, and an approximate Jensen wake model. These are educational engineering estimates, not a calibrated manufacturer controller or computational fluid dynamics model.
+- An evidence-based project assistant that answers documented questions directly and optionally uses Llama through Ollama for more complex questions. Local inference can time out; the assistant reports that limitation instead of inventing answers.
+
+## Run locally
+
+Python 3.12 is recommended. On Windows, open the repository in Visual Studio Code and use PowerShell:
+
+```powershell
 python -m venv .venv
-source .venv/Scripts/activate
-python -m pip install -r requirements.txt
-python -m pytest -q
-python -m uvicorn app:app --port 8000
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8014
 ```
 
-Open http://127.0.0.1:8000. The interface is available before data preparation; the farm is not invented. The browser requires internet access for the pinned Three.js and Plotly libraries. A graphics-enabled browser is required for the three-dimensional scene.
+Open [http://127.0.0.1:8014](http://127.0.0.1:8014). A clean clone does not contain the full reviewed release or trained model files, so the full historical application requires local data preparation first. Follow the [real-data run sheet](reports/REAL_DATA_RUN_SHEET.md) and [review guide](reports/REVIEW_GUIDE.md). The complete build entry point is `python -m scripts.run_everything`; the source-review checkpoint must be completed before training. Do not overwrite an existing reviewed release just to launch the application.
 
-## Complete build
+For an existing reviewed release, export a compact portfolio copy after reviewing the redistribution terms:
 
-Allocate substantial free disk space (at least 30 gigabytes recommended; actual peak usage and memory are unbenchmarked). Full data preparation is computationally heavy. A Google Colab runtime can be used, but it may require persistent storage and multiple sessions; its resource limits are not guaranteed to support the full audit. Start with a pilot if desired:
-
-```bash
-python -m scripts.download_data --years 2016
-python -m scripts.run_audit --years 2016 --turbines 1 --output data/audited/pilot
+```powershell
+.\.venv\Scripts\python.exe -m scripts.export_portfolio --publish-reviewed
+.\.venv\Scripts\python.exe -m http.server 8020 --bind 127.0.0.1 --directory docs
 ```
 
-Then build all stages with one entry point:
+Open [http://127.0.0.1:8020](http://127.0.0.1:8020). To run the analytical edition, use `python -m pip install -r streamlit_app/requirements.txt` and `python -m streamlit run streamlit_app/app.py` in an appropriate Python environment. Both editions read the same exported historical data. The Streamlit 3D tab embeds the deployed GitHub Pages edition; publish Pages first. For local development, set `KELMARSH_PAGES_URL=http://127.0.0.1:8020/` before launching Streamlit. Browser-only answers use documented evidence, not Llama. New-file inference and trained-model surfaces require the full local application. See [the publishing guide](PORTFOLIO_PUBLISHING.md) for GitHub Pages and Streamlit deployment.
 
-```bash
-python -m scripts.run_everything
-```
+For the optional local assistant, install Ollama and run `ollama pull llama3.2:3b`. The full dashboard can answer documented questions without the model. No paid model service is required for the local setup.
 
-This downloads and verifies the nine annual archives, inventories original metadata, audits all 54 turbine-year files, generates candidate signal mappings, and downloads and compares the twelve independently reconstructed files one at a time. It pauses at an engineering source-review checkpoint. This is not a request for another chat confirmation: the review is necessary to choose the real source headers and classify events correctly. Follow `reports/REVIEW_GUIDE.md`. Copy the example review configuration, fill in actual evidence, and approve only when justified. With the data reviewed and the terrain raster acquired, resume:
+## Repository structure
 
-```bash
-python -m scripts.run_everything --skip-download --skip-audit --skip-references --terrain path/to/terrain.tif --terrain-source "Environment Agency one-metre terrain model; actual tiles and date" --terrain-datum "reviewed vertical datum"
-```
+| Path | Contents |
+| --- | --- |
+| `notebooks/` | Data acquisition, forensic audit, training and evaluation |
+| `source/` | Data processing, models, monitoring, engineering calculations and assistant |
+| `digital_twin/` | Full interactive application interface |
+| `scripts/` | Build, verification, terrain and publishing utilities |
+| `docs/` | Static GitHub Pages edition and reviewed portfolio export |
+| `streamlit_app/` | Hosted analytical edition |
+| `reports/` | Methodology, review protocols and engineering documentation |
+| `tests/` | Software tests, including synthetic fixtures |
+| `public/release/` | Generated local serving release, excluded from version control |
 
-Without a terrain file the code permits a clearly labelled flat reference ground, but the real-terrain requirement remains incomplete. The source review must describe the same vertical reference. The scripts refuse to overwrite an existing completed release. Move the old `public/release` aside before intentionally rebuilding. Restart the web server after training, then open the application.
+## Limitations and next steps
 
-## Repository tour
+The project is an exploratory monitoring system, not an operational protection or maintenance decision system. Direction and elevation alignment conventions retain provisional assumptions. Measured terrain was integrated later; satellite imagery installation has not been confirmed, and field textures, vegetation, turbine shapes and atmospheric effects may be illustrative. Current weather, where available in the full edition, is model-estimated and separate from recorded turbine data.
 
-| Folder | Responsibility |
-|---|---|
-| `config` | Pinned publisher checksums and source review configuration |
-| `data` | Local raw data, audit outputs and metadata (not committed) |
-| `notebooks` | Stage one forensic audit and complete Google Colab training workflow |
-| `source` | Acquisition, audit, features, event alignment, normal behaviour modelling, alarm scoring, evaluation, geographic processing |
-| `scripts` | Repeatable build, source inspection, reference comparison, plots and recording |
-| `digital_twin` | Browser scene, turbine geometry, animated wind field, replay controls and visual interface |
-| `public/release` | Reduced reviewed historical data, fitted models and evaluation outputs; generated locally |
-| `tests` | Automated software tests using test-only artificial data |
-| `reports` | Scientific protocol, review guide, test output, limitations and generated plots |
+The optional recurrent temperature model has not been trained in the evaluated release. Gearbox-temperature modelling, false-alarm reduction, uncertainty calibration and original-versus-reconstructed model evaluation remain areas for further investigation; research utilities are included, but new performance gains have not been established. Remaining useful life estimation needs verified component failure and replacement histories.
 
-## Methodology and interview defence
+## Data sources and attribution
 
-- **Data quality first.** A preprint documents overlapping 2023 and 2024 export segments, measurement definition changes, late signal onset and physical inconsistencies. Keep raw source files immutable, compare every later copy, flag anomalies, compare the reconstructed tables with the published reference and preserve a disposition count for each selected signal. Never interpolate missing historical sensor readings. Suspected frozen runs are review flags because constant pitch or a stopped rotor may be legitimate.
-- **Operating condition.** Use source-coded events with explicit time intervals and category precedence. Unknown events remain unknown; curtailment, standby, planned work and stops do not define healthy operation. For training, require positive generation and exclude intervals around recorded faults and maintenance. For monitoring, do not require measured power to exceed a limit, since low power can itself indicate abnormal behaviour.
-- **Chronological separation.** Train before 2021; select models in 2021; estimate robust residual centre and scale in the first half of 2022; calibrate alarm thresholds in the second half of 2022; test only in 2023 and 2024. Purge the final fourteen days of each fitting partition from healthy selection. The held-out outcome labels are not used for fitting or threshold choice. Scores before 2023 are retrospective and not prospective warning evidence.
-- **Models.** Compare a half-metre-per-second binned median power curve with gradient boosting and a small fully connected neural network, with and without blade pitch. Predict power, rotor speed and available verified temperatures independently per turbine. Standardise neural network inputs and target using training data only. Use a fixed random seed and cap the training sample at 60,000 points per target to limit resource usage. Choose the lowest shared-validation mean absolute error. Report unavailable targets rather than fabricate them. The optional long short-term memory network uses twelve consecutive ten-minute observations for temperature targets. It is disabled by default; install `requirements-sequence.txt` and pass `--enable-sequence` to compare it with the simpler models on common chronological validation rows. Its training and real-data performance are not yet measured. If a simpler model wins, the selected flag records that outcome. The fully connected network records iteration count, stopping status and warnings.
-- **Anomaly score.** Centre each residual using its healthy calibration median and divide by a robust spread, with small physical noise floors. Average absolute standardised residuals across the full calibrated target set. Smooth causally with an exponentially weighted moving average of span 36 ten-minute intervals, requiring six consecutive eligible observations. Restart after gaps. Amber is the 99th percentile and red is the 99.5th percentile with six consecutive exceedances. Estimate threshold uncertainty with day-block resampling. The empirical percentile is not a guaranteed false-alarm rate; the actual episode rate is evaluated separately. A changing target set receives no score rather than an invalid threshold comparison.
-- **Fleet comparison.** Compare each standardised residual with the median of at least three other generating eligible turbines, excluding the selected turbine. This is supplementary evidence rather than part of the individual alarm threshold. Shared environmental conditions are not identical, and farm-wide abnormalities may cancel out in peer comparison. The viewer can inspect both.
-- **Evaluation.** A fault episode merges closely spaced recorded fault events within one day. Evaluate the predeclared thirty-day window, require at least 144 monitored intervals and a fully held-out window, and match an alarm start to at most one eligible incident. Report detected and missed episodes, lead time, unassessable events, monitoring coverage and false alarm episodes per thirty monitored days outside fault windows. Event logs do not guarantee independently confirmed component failure; unknown faults can contaminate apparent healthy periods. The implementation uses this fixed warning horizon rather than claiming optimisation on test results.
-- **Explanation.** Smoothed per-target absolute standardised residual contributions sum to the alarm score. Display the direction and magnitude of the current measurement difference, contribution percentages and fleet differences. The evidence is descriptive, not a causal diagnosis.
+- Charlie Plumley and Roberta Takeuchi, *Kelmarsh wind farm data*, version 4 (2025), Cubico Sustainable Investments Ltd. [Zenodo dataset](https://doi.org/10.5281/zenodo.16807551), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This project audits, deduplicates and screens the source measurements, derives residuals and scores, and publishes a limited historical subset after review.
+- Environment Agency, [LiDAR Composite Digital Terrain Model (1 m)](https://www.data.gov.uk/dataset/01b3ee39-da3f-47b6-83da-dc98e73a461f/lidar-composite-digital-terrain-model-dtm-1m). Terrain display is resampled and alignment is provisional. Retain the actual tile's attribution and licence information when publishing.
+- Independently reconstructed dataset: [Zenodo record 23171808](https://zenodo.org/records/23171808). Its reconstruction checks are separate from the outstanding model-evaluation comparison.
+- [Open-Meteo](https://open-meteo.com/) for current weather estimates in the full application.
 
-## Digital twin
+See [DATA_LICENSE.md](DATA_LICENSE.md) for original data attribution. The dataset licence does not automatically grant a licence to the project's source code. The project is independent and is not endorsed by the data provider or wind farm operator.
 
-The source static file is transformed into metres using British National Grid coordinates; north is negative scene depth, with true-north grid convergence accounted for. The optional raster is sampled onto a 121 by 121 mesh with source attribution and an elevation agreement check. Turbine rotor diameter is 92 metres; the six hub heights are verified before rendering. Three blades use per-blade measurements where available, otherwise a clearly documented neutral visual pose. Rotor animation uses measured ten-minute average speed in physical revolutions per minute, but the instantaneous phase is illustrative. Nacelle yaw uses the reviewed absolute facing convention. Missing readings remain unavailable. The wake cones and animated ribbons are illustrative, not validated fluid calculations. Wind is averaged across available turbine directions using vector arithmetic; wake orientation is local. No downstream loss is claimed from geometry alone.
+## About the creator
 
-Replay covers the entire historical period with ten-minute steps, variable playback speed, turbine selection, all-history event markers and detailed nearby event lists. The healthy power surface fixes the other inputs to the selected measurement and masks approximately unsupported wind conditions. The upload mode accepts a comma-separated file with `timestamp`, `turbine` and exact original reviewed headers. Explicit time zones and ten-minute alignment are required. Uploads receive preliminary instantaneous residuals only: absent operating-state and prior context mean calibrated persistent alarms cannot honestly be produced.
+I'm Richard Wanjala Okello, with a background in control engineering and an interest in data science, machine learning and industrial systems. Kelmarsh brings those interests together: the engineering behaviour of a real machine, the measurements that describe it, and the challenge of turning those measurements into something useful.
 
-## Results and visualisations
-
-After real fitting, `python -m scripts.plot_results` generates the following figures. They are intentionally absent in the untrained delivery:
-
-- `reports/figures/power_model_comparison.png`
-- `reports/figures/false_alarm_rate.png`
-- `reports/figures/warning_lead_time.png`
-
-The complete training notebook displays those figures with explanatory text, along with the evaluation tables. No fictional result plot is included. To capture a genuine walkthrough once the real release is running:
-
-```bash
-python -m pip install playwright
-python -m playwright install chromium
-python -m scripts.record_walkthrough
-```
-
-The recording requires a working graphics-enabled browser. A script is included, not a claimed recording.
-
-## Public deployment
-
-The selected platform is Hugging Face Spaces with a container. It allows browser-native Three.js and keeps the Python server focused on historical queries and inference. Create a new Space, choose Docker, and push this repository after producing a reviewed release. The supplied Dockerfile exposes port 7860. Keep raw files out of version control and use large-file storage for any reduced release files above the host's per-file limit. Match training and serving versions of scikit-learn, NumPy and joblib; freeze the successful training environment for deployment. Never load models from untrusted users. Check storage, memory and hosting limits before publishing. The repository alone can deploy an empty setup page, but a real-data portfolio link requires uploading the reviewed artifacts and checking the public page. No hosting account access or deployment has been performed here.
-
-## Sources and licence
-
-- Charlie Plumley and Roberta Takeuchi, Cubico Sustainable Investments, Kelmarsh wind farm data version four: https://doi.org/10.5281/zenodo.16807551 (Creative Commons Attribution 4.0 International).
-- Park and colleagues, structural defects in the Kelmarsh open dataset, under review: https://doi.org/10.5194/wes-2026-166; reconstructed reference: https://zenodo.org/records/23171808.
-- United Kingdom Environment Agency, one-metre composite elevation model: https://www.data.gov.uk/dataset/01b3ee39-da3f-47b6-83da-dc98e73a461f/lidar-composite-digital-terrain-model-dtm-1m. Verify the actual raster, coverage, licence and attribution when downloaded.
-
-See `DATA_LICENSE.md`. Preserve source attribution and document modifications in any published derivative. This is an academic portfolio project, not a certified operational protection or maintenance system.
+[GitHub profile](https://github.com/RichWOkello) · [Project repository](https://github.com/RichWOkello/Kelmarsh_Digital_Twin)

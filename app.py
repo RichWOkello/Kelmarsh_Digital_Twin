@@ -166,26 +166,34 @@ def public_github_profile():
 @app.post('/api/assistant')
 def assistant(request: AssistantRequest):
     """Answer from local release evidence and the selected historical interval."""
+    # One HTTP request for validated navigation or evidence-based chat.
+    action = engineering.command(request.question)
+    if action:
+        return engineering_command(request)
     direct = project_assistant.creator_answer(request.question)
     if direct is not None:
         return {'answer': direct, 'sources': ['project creator profile'],
                 'model': 'Verified project profile (no model inference)', 'historical_time': request.time}
+    from source import fast_answers
     selected_rows = []
-    nearby = []
-    if ready() and request.time:
-        selected = timestamp(request.time)
-        selected_rows = frame(str(selected))['rows']
-        if (RELEASE/'events.csv.gz').is_file():
-            candidates = events(str(selected), days=1, turbine=request.turbine)
-            candidates.sort(key=lambda row: abs(pd.Timestamp(row['start']) - selected))
-            nearby = candidates[:12]
-    evidence, sources = project_assistant.context(ROOT, RELEASE, request.question,
-        request.turbine, request.time, selected_rows, nearby)
+    q = fast_answers.normalize(request.question)
+    # Most questions do not need month files or the events table.
+    direct = fast_answers.answer(request.question, RELEASE, [], request.turbine, request.time)
+    needs_frame = any(word in q for word in ('score', 'turbine', 'fleet', 'power', 'rotor', 'temperature', 'bearing', 'wind', 'pitch', 'yaw', 'residual'))
+    if direct is not None and 'selected historical frame' not in direct[1]:
+        return {'answer': direct[0], 'sources': direct[1], 'model': 'Project evidence (no model inference)', 'historical_time': request.time}
+    if (needs_frame or (direct is not None and 'selected historical frame' in direct[1])) and ready() and request.time:
+        selected_rows = frame(request.time)['rows']
+    direct = fast_answers.answer(request.question, RELEASE, selected_rows, request.turbine, request.time)
+    if direct is not None:
+        return {'answer': direct[0], 'sources': direct[1], 'model': 'Project evidence (no model inference)', 'historical_time': request.time}
+    evidence, sources = fast_answers.compact_context(request.question, RELEASE, selected_rows, request.turbine, request.time)
     try:
-        answer = project_assistant.ask(request.question, evidence,
-            [item.model_dump() for item in request.history])
+        answer = project_assistant.ask(request.question, evidence, [item.model_dump() for item in request.history])
     except RuntimeError as error:
-        raise HTTPException(503, str(error)) from error
+        # Explicit degraded service, not a fabricated model answer.
+        fallback = 'The language model could not complete this question: ' + str(error) + ' Try a specific documented question such as "Best model", "Early warnings", "Data audit", "Compare the six turbines" or "Explain how anomaly detection works". These use project evidence without Llama.'
+        return {'answer': fallback, 'sources': [], 'model': 'Evidence-only fallback (no model answer)', 'historical_time': request.time}
     return {'answer': answer, 'sources': sources, 'model': project_assistant.MODEL,
         'historical_time': request.time}
 
@@ -244,6 +252,9 @@ def engineering_report(time:str,turbine:int=1,format:str="json"):
     if format != 'json': raise HTTPException(422,'Use json or html')
     return JSONResponse(payload,headers={'Content-Disposition':f'attachment; filename="kelmarsh_turbine_{turbine}_condition.json"'})
 
+from threading import BoundedSemaphore
+_GEARBOX_SCAN = BoundedSemaphore(1)
+
 @lru_cache(maxsize=12)
 def largest_gearbox(turbine, release_path):
     best=None
@@ -261,7 +272,11 @@ def largest_gearbox(turbine, release_path):
 def engineering_command(request:AssistantRequest):
     action=engineering.command(request.question)
     if action and action['type']=='gearbox':
-        require(); action=largest_gearbox(action['turbine'],str(RELEASE))
+        require()
+        if not _GEARBOX_SCAN.acquire(blocking=False):
+            raise HTTPException(429,'Another full-history gearbox scan is running.')
+        try: action=largest_gearbox(action['turbine'],str(RELEASE))
+        finally: _GEARBOX_SCAN.release()
         if not action: raise HTTPException(404,'No eligible held-out gearbox residual found')
     return {'action':action}
 

@@ -69,8 +69,10 @@ def test_route_reports_model_unavailable(monkeypatch, tmp_path):
         raise RuntimeError('Local Ollama is unavailable')
     monkeypatch.setattr(assistant, 'ask', unavailable)
     response = TestClient(application.app).post('/api/assistant', json={'question':'power'})
-    assert response.status_code == 503
-    assert 'Ollama' in response.json()['detail']
+    assert response.status_code == 200
+    assert 'Ollama' in response.json()['answer']
+    assert 'no model answer' in response.json()['model']
+    assert response.json()['sources'] == []
 
 
 def test_creator_profile_available_without_release(tmp_path):
@@ -128,3 +130,17 @@ def test_inference_timeout_is_distinct(monkeypatch):
     monkeypatch.setattr(assistant, 'local_request', slow)
     with pytest.raises(RuntimeError, match='timed out after'):
         assistant.ask('power', 'evidence', [])
+
+
+def test_direct_method_route_works_without_llama(monkeypatch,tmp_path):
+    monkeypatch.setattr(application,'RELEASE',tmp_path)
+    def fail(*args,**kwargs): raise AssertionError('A documented methodology question must not call Llama')
+    monkeypatch.setattr(assistant,'ask',fail)
+    r=TestClient(application.app).post('/api/assistant',json={'question':'Explain how anomaly detection works'})
+    assert r.status_code==200 and 'no model inference' in r.json()['model']
+    assert 'six consecutive' in r.json()['answer']
+
+
+def test_navigation_in_single_assistant_request():
+    r=TestClient(application.app).post('/api/assistant',json={'question':'Show turbine four'})
+    assert r.status_code==200 and r.json()['action']=={'type':'navigate','turbine':4}

@@ -8,10 +8,16 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, build_opener, ProxyHandler
 
 import pandas as pd
-from source import github_profile
+from source import github_profile, fast_answers
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout
+from threading import BoundedSemaphore
+
+_INFERENCE = BoundedSemaphore(1)
+_EXECUTOR = ThreadPoolExecutor(max_workers=1, thread_name_prefix="kelmarsh-llama")
 
 MODEL = os.environ.get('KELMARSH_LLAMA_MODEL', 'llama3.2:3b')
-TIMEOUT = max(30, min(900, int(os.environ.get('KELMARSH_OLLAMA_TIMEOUT', '300'))))
+TIMEOUT = 22  # Local socket timeout
+INFERENCE_DEADLINE = 25  # User-facing model wait, excluding evidence retrieval
 CONTEXT_BUDGET = max(8000, min(32000, int(os.environ.get('KELMARSH_EVIDENCE_CHARS', '16000'))))
 MODEL_CONTEXT = max(4096, min(12288, int(os.environ.get('KELMARSH_LLAMA_CONTEXT', '8192'))))
 # Do not forward project measurements to a remote provider or through a proxy.
@@ -63,10 +69,10 @@ def creator_answer(question):
     """Answer narrow attribution questions without waiting for model inference."""
     q = re.sub(r'[^a-z0-9 ]', '', question.lower()).strip()
     q = re.sub(r'\s+', ' ', q)
-    if re.fullmatch(r'who (?:did|built|made|created|developed|owns|authored|designed) (?:this|the|kelmarsh|the kelmarsh) (?:project|digital twin|digital twin project)', q) or re.fullmatch(r'who is (?:the )?(?:owner|builder|creator|developer|author) of (?:this|the) project', q):
+    if q in ('who did it', 'who did this', 'who built it', 'who created it', 'who developed it', 'who is the creator', 'who is the owner') or re.fullmatch(r'who (?:did|built|made|created|developed|owns|authored|designed) (?:this|the|kelmarsh|the kelmarsh) (?:project|digital twin|digital twin project)', q) or re.fullmatch(r'who is (?:the )?(?:owner|builder|creator|developer|author) of (?:this|the) project', q):
         return (PROJECT_CREATOR['name'] + ' is the project owner and builder of Kelmarsh Digital Twin. '
                 + PROJECT_CREATOR['attribution'] + ' [Source: project creator profile]')
-    if q in ('what is your github', 'what is the creators github', 'github profile', 'github link', 'what is the github link', 'where is the source code', 'what is the project repository', 'project repository'):
+    if q in ('what is your github', 'what is the creators github', 'github profile', 'github link', 'what is the github link', 'where is the source code', 'what is the project repository', 'project repository', 'what is the creators github profile', 'where can i find the project on github', 'where can i find the project source code', 'what is the creators github link'):
         return f"GitHub profile: {github_profile.PROFILE_URL} | Project repository: {github_profile.REPO_URL} [Source: project creator profile]"
     if q in ('who is richard wanjala okello', 'tell me about richard wanjala okello', 'tell me about the creator', 'tell me about the project creator', 'who is the project creator'):
         return PROJECT_CREATOR['profile'] + ' [Source: project creator profile]'
@@ -250,23 +256,37 @@ def local_request(path, payload=None, timeout=TIMEOUT):
 
 
 def ask(question, evidence, history):
-    """Send a bounded grounded conversation to the locally installed model."""
+    """At most one local inference, with a bounded user-facing wait."""
+    if not _INFERENCE.acquire(blocking=False):
+        raise RuntimeError('Llama is occupied with another request. Documented project questions still work without it.')
     messages = [{'role': 'system', 'content': SYSTEM}]
-    for item in history[-4:]:
-        if item['role'] in ('user', 'assistant'):
-            messages.append({'role': item['role'], 'content': item['content'][:1500]})
-    messages.append({'role': 'user', 'content': f'PROJECT EVIDENCE:\n{evidence}\n\nQUESTION:\n{question}'})
+    for item in history[-2:]:
+        if item.get('role') in ('user', 'assistant'):
+            messages.append({'role': item['role'], 'content': item['content'][:400]})
+    messages.append({'role': 'user', 'content': f'PROJECT EVIDENCE:\n{evidence[:4500]}\n\nQUESTION:\n{question[:2000]}'})
+    def invoke():
+        try:
+            result = local_request('/api/chat', {'model': MODEL, 'messages': messages, 'stream': False,
+                'options': {'temperature': .1, 'num_ctx': 4096, 'num_predict': 128}, 'keep_alive': '20m'}, timeout=TIMEOUT)
+            answer = result.get('message', {}).get('content', '').strip()
+            if not answer:
+                raise RuntimeError('Llama returned no answer.')
+            return answer
+        except HTTPError as error:
+            raise RuntimeError(f'Ollama returned HTTP {error.code}. Check that {MODEL} is installed.') from error
+        except (URLError, TimeoutError, OSError, ValueError) as error:
+            if isinstance(getattr(error, 'reason', error), TimeoutError):
+                raise RuntimeError(f'Local Ollama timed out after {TIMEOUT} seconds.') from error
+            raise RuntimeError('Local Ollama is unavailable or returned an invalid response.') from error
+        finally:
+            _INFERENCE.release()
     try:
-        result = local_request('/api/chat', {'model': MODEL, 'messages': messages, 'stream': False,
-            'options': {'temperature': .1, 'num_ctx': MODEL_CONTEXT, 'num_predict': 384}, 'keep_alive': '10m'}, timeout=TIMEOUT)
-    except HTTPError as error:
-        raise RuntimeError(f'Local Ollama returned {error.code}. Check that {MODEL} is installed.') from error
-    except (URLError, TimeoutError, OSError) as error:
-        reason = getattr(error, 'reason', error)
-        if isinstance(reason, TimeoutError):
-            raise RuntimeError(f'Local Ollama timed out after {TIMEOUT} seconds. Test a short API request and check available memory.') from error
-        raise RuntimeError(f'Local Ollama is unavailable ({type(reason).__name__}). Check the local service at {BASE}.') from error
-    answer = result.get('message', {}).get('content', '').strip()
-    if not answer:
-        raise RuntimeError('The local model returned an empty answer.')
-    return answer
+        future = _EXECUTOR.submit(invoke)
+    except Exception:
+        _INFERENCE.release()
+        raise
+    try:
+        return future.result(timeout=INFERENCE_DEADLINE)
+    except FutureTimeout as error:
+        # Do not release the gate while the worker is still running.
+        raise RuntimeError(f'Llama did not finish within {INFERENCE_DEADLINE} seconds.') from error
